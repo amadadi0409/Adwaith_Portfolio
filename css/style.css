@@ -1,15 +1,15 @@
 :root {
-  --bg: #2B2F35;
-  --card: #363B42;
-  --border: #474D55;
-  --border-strong: #565D66;
-  --text: #E6EAF0;
-  --text-bright: #F3F5F8;
-  --text-body: #DDE2E8;
-  --text-muted: #C2C8D0;
-  --text-faint: #B0B6BE;
-  --accent: #5EEAD4;
-  --accent-bg: #2E4D4A;
+  --bg: #0B1220;
+  --card: #111A2B;
+  --border: #1F2A3D;
+  --border-strong: #2C3A52;
+  --text: #E6EBF2;
+  --text-bright: #FFFFFF;
+  --text-body: #D3DAE5;
+  --text-muted: #A3AEC0;
+  --text-faint: #8693A8;
+  --accent: #7CC4FF;
+  --accent-bg: #16304A;
 }
 
 * { box-sizing: border-box; }
@@ -20,7 +20,7 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--text);
-  font-family: 'Geist', system-ui, -apple-system, sans-serif;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -36,7 +36,7 @@ a { color: var(--accent); }
   align-items: flex-start;
 }
 
-/* ---------- Left column: bio ---------- */
+/* Left column: bio */
 .bio {
   flex: 1 1 340px;
   max-width: 380px;
@@ -59,17 +59,17 @@ a { color: var(--accent); }
 
 h1 {
   margin: 0;
-  font-family: 'Space Grotesk', 'Geist', sans-serif;
+  font-family: 'Newsreader', Georgia, serif;
   font-weight: 600;
-  font-size: 40px;
+  font-size: 44px;
   line-height: 1.1;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.015em;
   color: var(--text-bright);
 }
 
 .degree {
   margin: 0;
-  font-size: 19px;
+  font-size: 20px;
   font-weight: 600;
   line-height: 1.45;
   color: var(--accent);
@@ -77,7 +77,7 @@ h1 {
 
 .school {
   margin: 0;
-  font-size: 19px;
+  font-size: 20px;
   font-weight: 500;
   line-height: 1.45;
   color: var(--text);
@@ -85,8 +85,8 @@ h1 {
 
 .email {
   margin: 8px 0 0;
-  font-family: 'Geist Mono', monospace;
-  font-size: 18px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 17px;
   font-weight: 500;
   line-height: 1.45;
   color: var(--text);
@@ -95,9 +95,9 @@ h1 {
 .intro {
   display: flex;
   flex-direction: column;
-  gap: 18px;
-  font-size: 22px;
-  line-height: 1.7;
+  gap: 22px;
+  font-size: 24px;
+  line-height: 1.65;
   color: var(--text-body);
 }
 .intro p { margin: 0; }
@@ -125,7 +125,7 @@ h1 {
 }
 .btn-icon:hover { border-color: var(--accent); color: var(--accent); }
 
-/* ---------- Right column: sections ---------- */
+/* Right column: sections */
 main {
   flex: 999 1 560px;
   min-width: 0;
@@ -138,11 +138,11 @@ section { display: flex; flex-direction: column; gap: 16px; }
 
 h2 {
   margin: 0;
-  font-family: 'Space Grotesk', 'Geist', sans-serif;
-  font-size: 24px;
-  font-weight: 600;
+  font-family: 'Newsreader', Georgia, serif;
+  font-size: 30px;
+  font-weight: 500;
   line-height: 1.2;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.01em;
   color: var(--text);
 }
 
@@ -162,8 +162,8 @@ h2 {
 
 .logo {
   flex: none;
-  width: 48px;
-  height: 48px;
+  width: 52px;
+  height: 52px;
   border-radius: 12px;
   object-fit: cover;
   display: flex;
@@ -179,9 +179,9 @@ h2 {
   gap: 5px;
 }
 
-h3 { margin: 0; font-size: 17px; font-weight: 600; }
+h3 { margin: 0; font-size: 19px; font-weight: 600; }
 
-.org { margin: 0; font-size: 15px; color: var(--text-muted); }
+.org { margin: 0; font-size: 17px; color: var(--text-muted); }
 
 .bullets {
   margin: 4px 0 0;
@@ -189,7 +189,7 @@ h3 { margin: 0; font-size: 17px; font-weight: 600; }
   display: flex;
   flex-direction: column;
   gap: 4px;
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 600;
   line-height: 1.5;
   color: var(--text);
@@ -208,16 +208,16 @@ h3 { margin: 0; font-size: 17px; font-weight: 600; }
 .date {
   flex: none;
   margin: 0;
-  font-family: 'Geist Mono', monospace;
-  font-size: 13px;
-  color: var(--text-faint);
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--text-muted);
 }
 
 .date-inline { display: none; }
 
 .project-link {
   align-self: flex-start;
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 600;
   text-decoration: none;
 }
@@ -246,9 +246,60 @@ h3 { margin: 0; font-size: 17px; font-weight: 600; }
   gap: 12px;
 }
 
-.project h3 { font-size: 20px; letter-spacing: -0.01em; }
+.project h3 { font-size: 21px; letter-spacing: -0.01em; }
 
-/* ---------- Tablet & phone ---------- */
+/* Publications */
+.pubs { border-top: 1px solid var(--border); }
+
+.pub {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 24px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.pub-title {
+  font-size: 20px;
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+  color: var(--text-bright);
+}
+
+.pub-authors { margin: 0; font-size: 18px; line-height: 1.5; color: var(--text-body); }
+.pub-me { color: var(--accent); font-weight: 600; }
+
+.pub-venue {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.5;
+  color: var(--text-faint);
+}
+.pub-year {
+  font-size: inherit;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.pub-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px; }
+
+.pub-btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 38px;
+  padding: 0 18px;
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--text);
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: border-color .15s, color .15s;
+}
+.pub-btn:hover { border-color: var(--accent); color: var(--accent); }
+
+/* Tablet & phone */
 @media (max-width: 900px) {
   .page { padding: 48px 24px; gap: 48px; }
   .bio { position: static; max-width: none; }
@@ -257,23 +308,28 @@ h3 { margin: 0; font-size: 17px; font-weight: 600; }
 @media (max-width: 600px) {
   .page { padding: 40px 20px; gap: 40px; }
   .bio { gap: 20px; }
+  .bullets { font-size: 15px; }
   .name-block-row { display: flex; align-items: center; gap: 16px; }
   .headshot { width: 84px; height: 100px; border-radius: 16px; }
-  h1 { font-size: 28px; }
-  .degree, .school { font-size: 17px; }
+  h1 { font-size: 30px; }
+  .degree, .school { font-size: 18px; }
   .email { font-size: 14px; white-space: nowrap; }
-  .intro { font-size: 19px; gap: 14px; }
-  h2 { font-size: 21px; }
+  .intro { font-size: 20px; gap: 16px; }
+  h2 { font-size: 24px; }
   .item { align-items: flex-start; gap: 14px; padding: 16px; }
   .logo { width: 40px; height: 40px; border-radius: 10px; }
   .item-body { gap: 4px; flex: 1 1 0; }
-  h3 { font-size: 15px; }
-  .org { font-size: 14px; }
-  .date { font-size: 12px; }
+  h3 { font-size: 17px; }
+  .org { font-size: 15px; }
+  .date { font-size: 14px; }
   .date-side { display: none; }
   .date-inline { display: block; }
   .project { padding: 16px; }
-  .project h3 { font-size: 17px; }
+  .pub { padding: 20px 0; }
+  .pub-title { font-size: 18px; }
+  .pub-authors { font-size: 16px; }
+  .pub-venue { font-size: 15px; }
+  .project h3 { font-size: 18px; }
 }
 
 @media (min-width: 601px) {
